@@ -1,0 +1,57 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.box-item {
+  height: 80px;
+  width: 80px;
+  background-color: rgb(245, 244, 238);
+  margin: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid black;
+}
+
+.box-item:hover {
+  background-color: rgb(235, 255, 255);
+}
+
+.box-item-on{
+  height: 80px;
+  width: 80px;
+  margin: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid black;
+  background-color: green;
+}
+
+
+.box-row-1, .box-row-n{
+  display: flex
+}
+
+export default function BoxOrderGameComponent(n) {
+  return (
+    <>
+      <h1>Select boxes in an order</h1>
+      <div className="box-row-1">
+        {[1, 2, 3].map((val) => {
+          return <div className="box-item"></div>;
+        })}
+      </div>
+      <div className="box-col-1">
+        {[1].map((val) => {
+          return <div className="box-item"></div>;
+        })}
+      </div>
+      <div className="box-row-n">
+        {[1, 2, 3].map((val) => {
+          return <div className="box-item"></div>;
+        })}
+      </div>
+    </>
+  );
+}
+
